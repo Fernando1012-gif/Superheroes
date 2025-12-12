@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Superheroes</string>
+
+    <string name="hero1">Superman Android</string>
+    <string name="description1">Fuerza sobrehumana y visión láser.</string>
+
+    <string name="hero2">Batman Android</string>
+    <string name="description2">Detective experto con gadgets avanzados.</string>
+
+    <string name="hero3">Flash Android</string>
+    <string name="description3">El más rápido del mundo.</string>
+
+    <string name="hero4">Wonder Woman Android</string>
+    <string name="description4">Guerrera legendaria con lazo de la verdad.</string>
+
+    <string name="hero5">Aquaman Android</string>
+    <string name="description5">Rey de Atlantis con poder sobre el océano.</string>
+
+    <string name="hero6">Green Lantern Android</string>
+    <string name="description6">Portador del anillo de poder.</string>
+</resources>
